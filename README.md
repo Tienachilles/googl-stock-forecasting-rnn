@@ -21,6 +21,11 @@ Deep Neural Networks course, Midterm Project 2, Group 1.
 | Bế Thành Tiến | [@Tienachilles](https://github.com/Tienachilles) |
 | Chử Vũ Thảo Hiền | [@dqchien](https://github.com/dqchien) |
 
+### My contributions (Bế Thành Tiến)
+
+- **Data processing** ([`code/01_data.ipynb`](code/01_data.ipynb)): loading and chronological sorting of the raw data, the 70/15/15 time-based split, Min-Max scaling fitted on the training rows only, building the 30-day sliding-window sequences, and the checks that the splits do not overlap in time and that inverse scaling recovers the original prices.
+- **SimpleRNN model** ([`code/02_model_training.ipynb`](code/02_model_training.ipynb)): the `Input → SimpleRNN(64, tanh) → Dropout(0.2) → Dense(1)` model, trained with Adam, MSE loss and early stopping on validation loss.
+
 ---
 
 ## Project Overview
